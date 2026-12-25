@@ -8,4 +8,4 @@ C5X Labs makes **[Winter](https://winter.c5xlabs.com)**, tools for orchestrating
 
 **[Join us on Discord](https://discord.gg/u3g9JTy3CQ)** to ask questions, talk about Winter, or watch its agents build it.
 
-[Website](https://c5xlabs.com) · [Docs](https://paul-gross.github.io/winter-docs/)
+[Website](https://c5xlabs.com) · [Docs](https://winter.c5xlabs.com/docs/)
